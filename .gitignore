@@ -1,0 +1,57 @@
+# macOS
+.DS_Store
+
+# Xcode user state and generated build output
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Local editor settings
+.vscode/
+.claude/
+
+# Temporary files
+*~
+*.swp
+*.tmp
+
+# --- Non-project source material (not part of the shipped app) ---
+# Raw/licensed stock assets, generation inputs, and scratch media that live
+# loose in the repo root. Derived assets actually bundled into the app live
+# under DirectorsViewfinder/DirectorsViewfinder/Resources/ and ARE tracked.
+/AdobeStock_*.png
+/AdobeStock_*.ai
+/AdobeStock_*.svg
+/*.mov
+/*.tif
+/*.tiff
+/*.jpg
+/*.jpeg
+/*.PNG
+/*.png
+/Film Emulation Luts/
+/FREE-SceneRef-FPEs/
+/Lens Icons/
+/Releases/
+/gfx-eterna-55-3d-lut-v110/
+/lens_catalog.json
+/lens_catalog_full.json
+
+# Build archives/exports
+*.xcarchive/
+*.ipa
+
+# Superseded planning/handoff docs from early development (content now
+# reflected in CLAUDE.md's "Current state" section).
+/01_Camera_Capture_MVP_Spec.md
+/GENERATE_REPORT_IMPLEMENTATION.md
+/HANDOFF.md
+/LAYER_COMPOSITION_IN_PDF.md
+/REPORT_GALLERY_COMPLETE.md
+/REPORT_GALLERY_SYSTEM.md
+

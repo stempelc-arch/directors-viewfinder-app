@@ -1,0 +1,39 @@
+{
+  "cameras": [
+    { "name": "RED Komodo 6K", "manufacturer": "RED", "sensorWidthPx": 6144, "sensorHeightPx": 3160, "sensorWidthMM": 27.03, "sensorHeightMM": 14.26, "notes": "Super 35, 16:9 crop option" },
+    { "name": "RED Ranger Monstro 8K", "manufacturer": "RED", "sensorWidthPx": 8192, "sensorHeightPx": 4320, "sensorWidthMM": 40.96, "sensorHeightMM": 21.60, "notes": "Large format VV" },
+    { "name": "RED V-Raptor 8K VV", "manufacturer": "RED", "sensorWidthPx": 8192, "sensorHeightPx": 4320, "sensorWidthMM": 40.96, "sensorHeightMM": 21.60, "notes": "Compact / handheld" },
+    { "name": "ARRI Alexa 35", "manufacturer": "ARRI", "sensorWidthPx": 4608, "sensorHeightPx": 3164, "sensorWidthMM": 27.99, "sensorHeightMM": 19.22, "notes": "Super 35 4.6K, ALEV 4 sensor" },
+    { "name": "ARRI Alexa Mini LF", "manufacturer": "ARRI", "sensorWidthPx": 4448, "sensorHeightPx": 3096, "sensorWidthMM": 36.70, "sensorHeightMM": 25.54, "notes": "Large format" },
+    { "name": "ARRI Alexa Mini SXT", "manufacturer": "ARRI", "sensorWidthPx": 3424, "sensorHeightPx": 2202, "sensorWidthMM": 28.25, "sensorHeightMM": 18.17, "notes": "Super 35" },
+    { "name": "Sony FX9", "manufacturer": "Sony", "sensorWidthPx": 4096, "sensorHeightPx": 2160, "sensorWidthMM": 35.70, "sensorHeightMM": 18.80, "notes": "Full-frame cinema" },
+    { "name": "Sony Venice", "manufacturer": "Sony", "sensorWidthPx": 6048, "sensorHeightPx": 4032, "sensorWidthMM": 36.20, "sensorHeightMM": 24.10, "notes": "Large format" },
+    { "name": "Sony FX30", "manufacturer": "Sony", "sensorWidthPx": 3840, "sensorHeightPx": 2160, "sensorWidthMM": 23.30, "sensorHeightMM": 13.10, "notes": "Super 35 compact" },
+    { "name": "Panasonic S1H", "manufacturer": "Panasonic", "sensorWidthPx": 6144, "sensorHeightPx": 3160, "sensorWidthMM": 36.00, "sensorHeightMM": 24.00, "notes": "Full-frame mirrorless" },
+    { "name": "Panasonic Lumix BGH1", "manufacturer": "Panasonic", "sensorWidthPx": 3840, "sensorHeightPx": 2160, "sensorWidthMM": 17.30, "sensorHeightMM": 13.00, "notes": "Micro Four Thirds" },
+    { "name": "Blackmagic Pocket 6K Pro", "manufacturer": "Blackmagic", "sensorWidthPx": 6144, "sensorHeightPx": 3456, "sensorWidthMM": 23.10, "sensorHeightMM": 12.99, "notes": "Super 35" },
+    { "name": "Blackmagic Pocket 4K", "manufacturer": "Blackmagic", "sensorWidthPx": 4096, "sensorHeightPx": 2160, "sensorWidthMM": 18.96, "sensorHeightMM": 10.00, "notes": "Micro Four Thirds" },
+    { "name": "Canon EOS R5 C", "manufacturer": "Canon", "sensorWidthPx": 8192, "sensorHeightPx": 4320, "sensorWidthMM": 36.00, "sensorHeightMM": 24.00, "notes": "Full-frame 8K hybrid" },
+    { "name": "Canon EOS C500 Mark II", "manufacturer": "Canon", "sensorWidthPx": 5952, "sensorHeightPx": 3140, "sensorWidthMM": 38.10, "sensorHeightMM": 20.10, "notes": "Full-frame 5.9K RAW" }
+  ],
+  "lenses": [
+    { "name": "Zeiss Master Prime 18mm", "manufacturer": "Zeiss", "focalLengthMM": 18, "maxAperture": 1.3, "minAperture": 22, "mount": "PL" },
+    { "name": "Zeiss Master Prime 25mm", "manufacturer": "Zeiss", "focalLengthMM": 25, "maxAperture": 1.3, "minAperture": 22, "mount": "PL" },
+    { "name": "Zeiss Master Prime 35mm", "manufacturer": "Zeiss", "focalLengthMM": 35, "maxAperture": 1.3, "minAperture": 22, "mount": "PL" },
+    { "name": "Zeiss Master Prime 50mm", "manufacturer": "Zeiss", "focalLengthMM": 50, "maxAperture": 1.3, "minAperture": 22, "mount": "PL" },
+    { "name": "Zeiss Master Prime 85mm", "manufacturer": "Zeiss", "focalLengthMM": 85, "maxAperture": 1.3, "minAperture": 22, "mount": "PL" },
+    { "name": "Zeiss Ultra Prime 32mm", "manufacturer": "Zeiss", "focalLengthMM": 32, "maxAperture": 1.9, "minAperture": 22, "mount": "PL" },
+    { "name": "Cooke S4/i 40mm", "manufacturer": "Cooke", "focalLengthMM": 40, "maxAperture": 2.0, "minAperture": 22, "mount": "PL" },
+    { "name": "Cooke Anamorphic/i 50mm", "manufacturer": "Cooke", "focalLengthMM": 50, "maxAperture": 2.3, "minAperture": 22, "mount": "PL", "isAnamorphic": true, "anamorphicSqueeze": 2.0 },
+    { "name": "Cooke Anamorphic/i 75mm", "manufacturer": "Cooke", "focalLengthMM": 75, "maxAperture": 2.3, "minAperture": 22, "mount": "PL", "isAnamorphic": true, "anamorphicSqueeze": 2.0 },
+    { "name": "ARRI Signature Prime 47mm", "manufacturer": "ARRI", "focalLengthMM": 47, "maxAperture": 1.8, "minAperture": 22, "mount": "LPL" },
+    { "name": "ARRI Master Prime 65mm", "manufacturer": "ARRI", "focalLengthMM": 65, "maxAperture": 1.3, "minAperture": 22, "mount": "PL" },
+    { "name": "Sony FE 24mm GM", "manufacturer": "Sony", "focalLengthMM": 24, "maxAperture": 1.4, "minAperture": 22, "mount": "FE" },
+    { "name": "Sony FE 50mm GM", "manufacturer": "Sony", "focalLengthMM": 50, "maxAperture": 1.4, "minAperture": 16, "mount": "FE" },
+    { "name": "Rokinon Xeen 24mm", "manufacturer": "Rokinon", "focalLengthMM": 24, "maxAperture": 1.5, "minAperture": 22, "mount": "EF" },
+    { "name": "Rokinon Xeen 50mm", "manufacturer": "Rokinon", "focalLengthMM": 50, "maxAperture": 1.5, "minAperture": 22, "mount": "EF" },
+    { "name": "Tokina Vista 35mm", "manufacturer": "Tokina", "focalLengthMM": 35, "maxAperture": 1.5, "minAperture": 22, "mount": "PL" },
+    { "name": "Contax Zeiss 85mm (vintage)", "manufacturer": "Zeiss", "focalLengthMM": 85, "maxAperture": 1.4, "minAperture": 16, "mount": "EF" },
+    { "name": "Leica R 35mm (vintage)", "manufacturer": "Leica", "focalLengthMM": 35, "maxAperture": 2.0, "minAperture": 16, "mount": "EF" }
+  ]
+}

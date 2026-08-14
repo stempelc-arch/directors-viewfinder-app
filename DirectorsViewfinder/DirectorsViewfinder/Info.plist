@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundleDisplayName</key>
+	<string>Directors Viewfinder</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundlePackageType</key>
+	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+
+	<!-- URL scheme for the slate widget's deep links (dvf://project/...) -->
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.colby.DirectorsViewfinder.deeplink</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>dvf</string>
+			</array>
+		</dict>
+	</array>
+
+	<!-- Privacy usage descriptions -->
+	<key>NSCameraUsageDescription</key>
+	<string>The viewfinder uses the camera to frame shots and capture reference stills and clips.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>The microphone records audio for reference video clips.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Captured stills can be exported to your photo library.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>The Stand In feature lets you pick a photo to use as a custom silhouette.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Location is tagged onto captures to record where shots were scouted.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>The iPad companion uses the local network to automatically discover and sync with the camera device.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_dvf-sync._tcp</string>
+	</array>
+
+	<!-- A single responsive system launch screen avoids a second in-app splash
+	     and scales the Prime artwork consistently on iPhone and iPad. -->
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UILaunchStoryboardName~ipad</key>
+	<string>LaunchScreenPad</string>
+
+	<!-- Full screen required — this app is a camera tool, not a document app -->
+	<key>UIRequiresFullScreen</key>
+	<true/>
+
+	<!-- The launch tab is Projects (portrait-friendly, rotates freely), so the
+	     launch list matches its allowed set: portrait + landscape, no upside-down.
+	     At runtime the AppDelegate's supportedInterfaceOrientationsFor overrides
+	     this list per-tab (the viewfinder tab still locks to landscape-only). -->
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+
+	<!-- iPad orientations -->
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+</dict>
+</plist>

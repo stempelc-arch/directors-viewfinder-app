@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Camera Control launch is disabled until a paid Apple Developer Program
+	     membership is available: com.apple.developer.locked-camera-capture is a
+	     restricted entitlement a Personal Team can't provision. To RE-ENABLE,
+	     restore the line below AND re-attach the CameraCaptureExtension target in
+	     project.pbxproj (add A3000041 to the app's dependencies + A3000030 to the
+	     "Embed ExtensionKit Extensions" phase) — see CLAUDE.md. -->
+	<!-- <key>com.apple.developer.locked-camera-capture</key><true/> -->
+	<key>com.apple.security.application-groups</key>
+	<array>
+		<string>group.com.colby.DirectorsViewfinder</string>
+	</array>
+</dict>
+</plist>
